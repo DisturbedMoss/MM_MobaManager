@@ -1,0 +1,48 @@
+[gd_scene format=3 uid="uid://u44q40xwb4rt"]
+
+[ext_resource type="Script" uid="uid://besk321qvnhm" path="res://scripts/ui/main.gd" id="1_u1xfj"]
+
+[node name="Main" type="Node2D" unique_id=2049146250]
+script = ExtResource("1_u1xfj")
+
+[node name="Background" type="ColorRect" parent="." unique_id=275766706]
+offset_right = 1280.0
+offset_bottom = 720.0
+color = Color(0.043137256, 0.0627451, 0.1254902, 1)
+
+[node name="CenterContainer" type="CenterContainer" parent="." unique_id=1377413309]
+offset_right = 1280.0
+offset_bottom = 720.0
+
+[node name="MenuContainer" type="VBoxContainer" parent="CenterContainer" unique_id=1205646866]
+layout_mode = 2
+theme_override_constants/separation = 16
+
+[node name="GameTitle" type="Label" parent="CenterContainer/MenuContainer" unique_id=1673944453]
+layout_mode = 2
+theme_override_font_sizes/font_size = 42
+text = "MM: MOBA MANAGER"
+
+[node name="Subtitle" type="Label" parent="CenterContainer/MenuContainer" unique_id=902741025]
+layout_mode = 2
+theme_override_font_sizes/font_size = 12
+text = "THE ESPORTS MANAGEMENT EXPERIENCE"
+
+[node name="NewCareerButton" type="Button" parent="CenterContainer/MenuContainer" unique_id=1273424395]
+custom_minimum_size = Vector2(280, 48)
+layout_mode = 2
+text = "NOVA CARREIRA"
+
+[node name="ContinueButton" type="Button" parent="CenterContainer/MenuContainer" unique_id=937397803]
+layout_mode = 2
+text = "CONTINUAR"
+
+[node name="OptionsButton" type="Button" parent="CenterContainer/MenuContainer" unique_id=415424293]
+layout_mode = 2
+text = "OPÇÕES"
+
+[node name="ExitButton" type="Button" parent="CenterContainer/MenuContainer" unique_id=303917211]
+layout_mode = 2
+text = "SAIR"
+
+[node name="InfoDialog" type="AcceptDialog" parent="." unique_id=1818266402]
