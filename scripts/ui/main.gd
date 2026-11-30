@@ -1,4 +1,4 @@
-extends Node2D
+extends Control
 
 @onready var new_career_button: Button = $CenterContainer/MenuContainer/NewCareerButton
 @onready var continue_button: Button = $CenterContainer/MenuContainer/ContinueButton
@@ -13,7 +13,9 @@ func _ready() -> void:
 	exit_button.pressed.connect(_on_exit_pressed)
 
 func _on_new_career_pressed() -> void:
-	show_message("Nova Carreira Criada", "O sistema sera desenvolvido em breve")
+	get_tree().change_scene_to_file(
+		"res://scenes/career/new_career.tscn"
+		)
 
 func _on_continue_pressed() -> void:
 	show_message("Continuar", "O sistema sera desenvolvido em breve")

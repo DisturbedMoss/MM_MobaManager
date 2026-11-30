@@ -2,15 +2,19 @@
 
 [ext_resource type="Script" uid="uid://besk321qvnhm" path="res://scripts/ui/main.gd" id="1_u1xfj"]
 
-[node name="Main" type="Node2D" unique_id=2049146250]
+[node name="Main" type="Control" unique_id=876828570]
+layout_mode = 3
+anchors_preset = 0
 script = ExtResource("1_u1xfj")
 
 [node name="Background" type="ColorRect" parent="." unique_id=275766706]
+layout_mode = 0
 offset_right = 1280.0
 offset_bottom = 720.0
 color = Color(0.043137256, 0.0627451, 0.1254902, 1)
 
 [node name="CenterContainer" type="CenterContainer" parent="." unique_id=1377413309]
+layout_mode = 0
 offset_right = 1280.0
 offset_bottom = 720.0
 

@@ -1,0 +1,74 @@
+[gd_scene format=3 uid="uid://cfmphc6ouusaw"]
+
+[ext_resource type="Script" uid="uid://y5tmytc5487v" path="res://scripts/ui/new_career.gd" id="1_6dd8k"]
+
+[node name="NewCareer" type="Control" unique_id=84631213]
+layout_mode = 3
+anchors_preset = 0
+script = ExtResource("1_6dd8k")
+
+[node name="Background" type="ColorRect" parent="." unique_id=839285646]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+color = Color(0.043137256, 0.0627451, 0.1254902, 1)
+
+[node name="MarginContainer" type="MarginContainer" parent="." unique_id=926589839]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+theme_override_constants/margin_left = 40
+theme_override_constants/margin_top = 40
+theme_override_constants/margin_right = 40
+theme_override_constants/margin_bottom = 40
+
+[node name="Content" type="VBoxContainer" parent="MarginContainer" unique_id=1964172400]
+layout_mode = 2
+theme_override_constants/separation = 14
+alignment = 1
+
+[node name="Title" type="Label" parent="MarginContainer/Content" unique_id=1942586601]
+layout_mode = 2
+theme_override_font_sizes/font_size = 32
+text = "	CRIAR NOVA CARREIRA"
+
+[node name="Description" type="Label" parent="MarginContainer/Content" unique_id=602941633]
+layout_mode = 2
+theme_override_font_sizes/font_size = 14
+text = "Configure sua jornada no cenário competitivo"
+
+[node name="CoachLabel" type="Label" parent="MarginContainer/Content" unique_id=888220276]
+layout_mode = 2
+text = "	Nome do treinador"
+
+[node name="CoachNameInput" type="LineEdit" parent="MarginContainer/Content" unique_id=1020769722]
+custom_minimum_size = Vector2(420, 42)
+layout_mode = 2
+placeholder_text = "Digite seu nome"
+
+[node name="TeamLabel" type="Label" parent="MarginContainer/Content" unique_id=1692265052]
+layout_mode = 2
+text = "	Nome da equipe"
+
+[node name="TeamNameInput" type="LineEdit" parent="MarginContainer/Content" unique_id=1508024511]
+custom_minimum_size = Vector2(420, 42)
+layout_mode = 2
+placeholder_text = "Digite o nome da equipe"
+
+[node name="RegionLabel" type="Label" parent="MarginContainer/Content" unique_id=806157549]
+layout_mode = 2
+text = "Região competitiva"
+
+[node name="RegionOption" type="OptionButton" parent="MarginContainer/Content" unique_id=799930513]
+custom_minimum_size = Vector2(420, 42)
+layout_mode = 2
+
+[node name="StartButton" type="Button" parent="MarginContainer/Content" unique_id=1065410200]
+custom_minimum_size = Vector2(420, 48)
+layout_mode = 2
+text = "INICIAR CARREIRA"
+
+[node name="BackButton" type="Button" parent="MarginContainer/Content" unique_id=1018351035]
+custom_minimum_size = Vector2(420, 48)
+layout_mode = 2
+text = "VOLTAR"
